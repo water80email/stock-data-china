@@ -44,7 +44,7 @@ def main():
     now = datetime.now(ZoneInfo('Asia/Shanghai'))
     # Never collect an unfinished session, including during manual daytime backfills.
     cutoff = now.date() if now.hour >= 18 else now.date() - timedelta(days=1)
-    calendar = retry(ak.tool_trade_date_hist_sina)
+    calendar = retry(ak.calendar_trade_date_hist_sina)
     dates = sorted(str(d)[:10] for d in calendar['trade_date'])
     if max(dates) < cutoff.isoformat():
         raise RuntimeError('Outdated trading calendar')
