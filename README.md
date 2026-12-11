@@ -1,6 +1,14 @@
 # China A-share daily data
 
-Daily unadjusted OHLCV and SVG candlestick charts for Shanghai, Shenzhen and Beijing A shares, collected through AKShare's Eastmoney interfaces. No provider token is required. History accumulates from the first successful run; this is not a historical archive or an intraday feed.
+Daily unadjusted OHLCV and SVG candlestick charts for Shanghai, Shenzhen and Beijing A shares, collected through AKShare's Eastmoney interfaces. No provider token is required. The resumable historical collector requests daily data from 1990-01-01 through the latest closed trading session. Actual start dates depend on listing date and provider coverage. This is not an intraday feed or a guaranteed archive of delisted securities.
+
+## Historical backfill
+
+The workflow also runs at 10:37, 14:37, 22:37 and 02:37 China time, including weekends, to download history in batches of up to 400 stocks or 30 minutes. Progress is saved on the `data` branch and resumes automatically. Missing histories are downloaded first. Once downloaded, histories are refreshed incrementally with a seven-calendar-day overlap to repair gaps and recent corrections. Old files are preserved when a provider request fails. Empty initial responses are errors and never count as completed history.
+
+`history-status.json` reports each stock's first/last available dates, row count, last checked session and errors. `downloaded_symbols` counts successful initial downloads; `complete_for_target` indicates whether every currently listed stock has been checked through the target session. A checked suspended stock can have an older last bar. `universe.json` lists the current provider universe. Do not interpret partial progress as complete market history. History backfill does not reconstruct old whole-market `daily/` snapshots; read `stocks/` for historical bars. Retired stock files are retained, but discovery of already delisted companies is outside this provider universe.
+
+The initial full-market backfill takes multiple runs and can take several days, depending on upstream availability. Daily closing snapshots update the current bars for all stocks independently of backfill progress; periodic historical refreshes also repair missed sessions. There is no guaranteed completion time. To start immediately, manually run the workflow with `mode: history`. Use `mode: daily` for a same-day snapshot after 18:00 China time.
 
 ## Schedule
 
@@ -14,7 +22,7 @@ Scheduled Actions can be delayed or dropped and public-repository schedules can 
 
 1. Put these files on the repository's default `main` branch.
 2. Enable Actions and allow the workflow's `contents: write` permission. No personal access token secret is needed.
-3. Run **Collect A-share daily data** manually after 18:00 China time on a trading day. The first successful run creates the public `data` branch.
+3. Run **Collect A-share daily data** manually with `mode: history` to begin downloading historical data immediately. The first successful batch creates the public `data` branch.
 4. Confirm its manifest trade date and inspect the first workflow logs. Scheduled runs then maintain it.
 
 ## Public consumption
@@ -24,6 +32,8 @@ Files on the `data` branch:
 | Path | Contents |
 | --- | --- |
 | `manifest.json` | Schema, trade date, collection time, source, counts, skipped zero-volume codes, snapshot SHA-256 |
+| `history-status.json` | Historical coverage, per-stock progress and provider errors |
+| `universe.json` | Currently listed stock codes and names |
 | `daily/YYYY-MM-DD.csv` | Whole-market daily snapshot |
 | `stocks/000001.csv` | Accumulated daily bars for a six-character stock code |
 | `charts/000001.svg` | Latest 120 available daily candles; red up, green down |

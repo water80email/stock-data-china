@@ -3,7 +3,13 @@ on:
   schedule:
     - cron: '17 10 * * 1-5'
     - cron: '47 13 * * 1-5'
+    - cron: '37 2,6,14,18 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [history, daily]
+        default: history
 permissions:
   contents: write
 concurrency:
@@ -30,11 +36,21 @@ jobs:
           else
             mkdir data
           fi
-      - run: python scripts/collect.py
+      - name: Collect daily snapshot or resume historical collection
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = history ] || [ "$SCHEDULE" = '37 2,6,14,18 * * *' ]; then
+            python scripts/backfill.py
+          else
+            python scripts/collect.py
+          fi
       - name: Publish validated data
         shell: bash
         run: |
-          test -f data/manifest.json || exit 0
+          test -f data/manifest.json || test -f data/history-status.json || exit 0
           cd data
           if [ ! -e .git ]; then
             git init -b data
@@ -43,7 +59,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add daily stocks charts manifest.json
+          git add --all
           git diff --cached --quiet && exit 0
           git commit -m "Update validated daily A-share data"
           git push origin HEAD:refs/heads/data

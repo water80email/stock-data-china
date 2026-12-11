@@ -108,7 +108,7 @@ def main():
             writer.writeheader()
             writer.writerows(history)
         (root / 'charts' / f'{bar["symbol"]}.svg').write_text(svg(history, bar['symbol']), encoding='utf-8')
-    manifest = dict(schema_version=1, trade_date=today, collected_at=now.isoformat(), source='Eastmoney via AKShare', adjustment='none', volume_unit='100 shares (lots)', amount_unit='CNY', universe_count=count, bar_count=len(bars), zero_volume_symbols=suspended, snapshot=f'daily/{today}.csv', sha256=hashlib.sha256(snapshot.read_bytes()).hexdigest(), history_start='First successful collection; no historical backfill')
+    manifest = dict(schema_version=1, trade_date=today, collected_at=now.isoformat(), source='Eastmoney via AKShare', adjustment='none', volume_unit='100 shares (lots)', amount_unit='CNY', universe_count=count, bar_count=len(bars), zero_volume_symbols=suspended, snapshot=f'daily/{today}.csv', sha256=hashlib.sha256(snapshot.read_bytes()).hexdigest(), history_status='history-status.json (backfill coverage tracked independently)')
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'Validated {len(bars)} bars for {today}')
 
