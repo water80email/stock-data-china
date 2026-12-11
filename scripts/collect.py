@@ -62,7 +62,7 @@ def main():
     if now.hour < 18:
         raise RuntimeError('Run after 18:00 Asia/Shanghai')
     today = now.date().isoformat()
-    calendar = retry(ak.tool_trade_date_hist_sina)
+    calendar = retry(ak.calendar_trade_date_hist_sina)
     dates = {str(x)[:10] for x in calendar['trade_date']}
     if today not in dates:
         if max(dates) < today:
