@@ -53,8 +53,8 @@ def main():
     if universe_path.exists() and time.time() - universe_path.stat().st_mtime < 86400:
         universe = json.loads(universe_path.read_text(encoding='utf-8'))
     else:
-        quotes = retry(ak.stock_zh_a_spot_em).to_dict('records')
-        universe = {str(r['代码']).zfill(6): str(r['名称']) for r in quotes}
+        quotes = retry(ak.stock_info_a_code_name).to_dict('records')
+        universe = {str(r['code']).zfill(6): str(r['name']) for r in quotes}
         if len(universe) < 4000 or len(universe) != len(quotes):
             raise RuntimeError('Incomplete or duplicate stock universe')
         write_json(universe_path, universe)
@@ -62,8 +62,9 @@ def main():
     symbols = sorted(universe, key=lambda s: (bool(state['symbols'].get(s, {}).get('first_date')), state['symbols'].get(s, {}).get('checked_through', ''), s))
     deadline = time.monotonic() + 1800
     attempted = 0
+    batch_limit = 400 if state_path.exists() else 10
     for symbol in symbols:
-        if attempted >= 400 or time.monotonic() > deadline:
+        if attempted >= batch_limit or time.monotonic() > deadline:
             break
         status = state['symbols'].get(symbol, {})
         if status.get('checked_through') == target:
@@ -92,6 +93,9 @@ def main():
         except Exception as exc:
             state['symbols'][symbol] = dict(status, error=str(exc)[:300])
             print(f'{symbol}: {type(exc).__name__}', flush=True)
+            if type(exc).__name__ == 'Push2RateLimitError':
+                write_json(state_path, state)
+                break
         state.update(target_date=target, updated_at=now.isoformat(), universe_count=len(universe), source='Eastmoney via AKShare', adjustment='none', requested_start='1990-01-01', coverage='Currently listed Shanghai/Shenzhen/Beijing A shares available from provider; delisted history not guaranteed')
         state['downloaded_symbols'] = sum(bool(state['symbols'].get(s, {}).get('first_date')) for s in universe)
         state['current_symbols'] = sum(state['symbols'].get(s, {}).get('checked_through') == target for s in universe)
