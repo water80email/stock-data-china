@@ -15,7 +15,9 @@ def retry(fn):
     for attempt in range(3):
         try:
             return fn()
-        except Exception:
+        except Exception as exc:
+            if type(exc).__name__ == 'Push2RateLimitError':
+                raise
             if attempt == 2:
                 raise
             time.sleep(5 * (attempt + 1))
