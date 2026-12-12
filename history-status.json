@@ -55,17 +55,41 @@
       "checked_through": "2026-12-11"
     },
     "000014": {
+      "first_date": "1992-06-02",
+      "last_date": "2026-12-11",
+      "rows": 8238,
+      "checked_through": "2026-12-11"
+    },
+    "000017": {
+      "first_date": "1992-03-31",
+      "last_date": "2026-12-11",
+      "rows": 7317,
+      "checked_through": "2026-12-11"
+    },
+    "000019": {
+      "first_date": "1992-10-12",
+      "last_date": "2026-12-11",
+      "rows": 7923,
+      "checked_through": "2026-12-11"
+    },
+    "000020": {
+      "first_date": "1992-04-28",
+      "last_date": "2026-12-11",
+      "rows": 7897,
+      "checked_through": "2026-12-11"
+    },
+    "000021": {
       "error": "东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     }
   },
   "target_date": "2026-12-11",
-  "updated_at": "2026-12-12T23:38:27.951442+08:00",
+  "updated_at": "2026-12-13T03:51:05.790440+08:00",
   "universe_count": 5583,
   "source": "Eastmoney via AKShare",
   "adjustment": "none",
   "requested_start": "1990-01-01",
   "coverage": "Currently listed Shanghai/Shenzhen/Beijing A shares available from provider; delisted history not guaranteed",
-  "downloaded_symbols": 9,
-  "current_symbols": 6,
+  "downloaded_symbols": 13,
+  "current_symbols": 10,
   "complete_for_target": false
 }
