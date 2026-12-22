@@ -3283,7 +3283,10 @@
       "checked_through": "2026-12-21"
     },
     "002016": {
-      "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+      "first_date": "2004-07-08",
+      "last_date": "2026-12-21",
+      "rows": 5303,
+      "checked_through": "2026-12-21"
     },
     "002017": {
       "first_date": "2004-07-13",
@@ -3430,7 +3433,10 @@
       "checked_through": "2026-12-21"
     },
     "002042": {
-      "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&secid=0.002042&beg"
+      "first_date": "2005-04-27",
+      "last_date": "2026-12-21",
+      "rows": 4992,
+      "checked_through": "2026-12-21"
     },
     "002043": {
       "first_date": "2005-05-10",
@@ -3857,16 +3863,19 @@
       "last_date": "2026-12-21",
       "rows": 4681,
       "checked_through": "2026-12-21"
+    },
+    "002120": {
+      "error": "东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     }
   },
   "target_date": "2026-12-21",
-  "updated_at": "2026-12-22T11:21:25.698461+08:00",
+  "updated_at": "2026-12-22T15:43:56.152754+08:00",
   "universe_count": 5583,
   "source": "Eastmoney via AKShare",
   "adjustment": "none",
   "requested_start": "1990-01-01",
   "coverage": "Currently listed Shanghai/Shenzhen/Beijing A shares available from provider; delisted history not guaranteed",
-  "downloaded_symbols": 642,
-  "current_symbols": 400,
+  "downloaded_symbols": 644,
+  "current_symbols": 402,
   "complete_for_target": false
 }
