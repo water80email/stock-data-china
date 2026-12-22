@@ -1465,17 +1465,2408 @@
       "checked_through": "2026-12-21"
     },
     "000733": {
-      "error": "东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
+      "first_date": "1997-07-03",
+      "last_date": "2026-12-21",
+      "rows": 7070,
+      "checked_through": "2026-12-21"
+    },
+    "000735": {
+      "first_date": "1997-06-11",
+      "last_date": "2026-12-21",
+      "rows": 7064,
+      "checked_through": "2026-12-21"
+    },
+    "000736": {
+      "first_date": "1997-04-25",
+      "last_date": "2026-12-21",
+      "rows": 6535,
+      "checked_through": "2026-12-21"
+    },
+    "000737": {
+      "first_date": "1997-04-28",
+      "last_date": "2026-12-21",
+      "rows": 7071,
+      "checked_through": "2026-12-21"
+    },
+    "000738": {
+      "first_date": "1997-06-26",
+      "last_date": "2026-12-21",
+      "rows": 7009,
+      "checked_through": "2026-12-21"
+    },
+    "000739": {
+      "first_date": "1997-05-09",
+      "last_date": "2026-12-21",
+      "rows": 7036,
+      "checked_through": "2026-12-21"
+    },
+    "000750": {
+      "first_date": "1997-07-09",
+      "last_date": "2026-12-21",
+      "rows": 5927,
+      "checked_through": "2026-12-21"
+    },
+    "000751": {
+      "first_date": "1997-06-26",
+      "last_date": "2026-12-21",
+      "rows": 6645,
+      "checked_through": "2026-12-21"
+    },
+    "000752": {
+      "first_date": "1997-06-25",
+      "last_date": "2026-12-21",
+      "rows": 6992,
+      "checked_through": "2026-12-21"
+    },
+    "000753": {
+      "first_date": "1997-06-26",
+      "last_date": "2026-12-21",
+      "rows": 7061,
+      "checked_through": "2026-12-21"
+    },
+    "000755": {
+      "first_date": "1997-06-27",
+      "last_date": "2026-12-21",
+      "rows": 6708,
+      "checked_through": "2026-12-21"
+    },
+    "000756": {
+      "first_date": "1997-08-06",
+      "last_date": "2026-12-21",
+      "rows": 6976,
+      "checked_through": "2026-12-21"
+    },
+    "000757": {
+      "first_date": "1997-06-27",
+      "last_date": "2026-12-21",
+      "rows": 5405,
+      "checked_through": "2026-12-21"
+    },
+    "000758": {
+      "first_date": "1997-04-16",
+      "last_date": "2026-12-21",
+      "rows": 7064,
+      "checked_through": "2026-12-21"
+    },
+    "000759": {
+      "first_date": "1997-05-19",
+      "last_date": "2026-12-21",
+      "rows": 6954,
+      "checked_through": "2026-12-21"
+    },
+    "000761": {
+      "first_date": "1998-01-15",
+      "last_date": "2026-12-21",
+      "rows": 6874,
+      "checked_through": "2026-12-21"
+    },
+    "000762": {
+      "first_date": "1997-07-08",
+      "last_date": "2026-12-21",
+      "rows": 6998,
+      "checked_through": "2026-12-21"
+    },
+    "000766": {
+      "first_date": "1997-04-30",
+      "last_date": "2026-12-21",
+      "rows": 6685,
+      "checked_through": "2026-12-21"
+    },
+    "000767": {
+      "first_date": "1997-06-09",
+      "last_date": "2026-12-21",
+      "rows": 6972,
+      "checked_through": "2026-12-21"
+    },
+    "000768": {
+      "first_date": "1997-06-26",
+      "last_date": "2026-12-21",
+      "rows": 6975,
+      "checked_through": "2026-12-21"
+    },
+    "000776": {
+      "first_date": "1997-06-11",
+      "last_date": "2026-12-21",
+      "rows": 6225,
+      "checked_through": "2026-12-21"
+    },
+    "000777": {
+      "first_date": "1997-07-10",
+      "last_date": "2026-12-21",
+      "rows": 7030,
+      "checked_through": "2026-12-21"
+    },
+    "000778": {
+      "first_date": "1997-06-06",
+      "last_date": "2026-12-21",
+      "rows": 7041,
+      "checked_through": "2026-12-21"
+    },
+    "000779": {
+      "first_date": "1997-05-28",
+      "last_date": "2026-12-21",
+      "rows": 6917,
+      "checked_through": "2026-12-21"
+    },
+    "000782": {
+      "first_date": "1997-06-19",
+      "last_date": "2026-12-21",
+      "rows": 6974,
+      "checked_through": "2026-12-21"
+    },
+    "000783": {
+      "first_date": "1997-07-31",
+      "last_date": "2026-12-21",
+      "rows": 6821,
+      "checked_through": "2026-12-21"
+    },
+    "000785": {
+      "first_date": "1997-07-11",
+      "last_date": "2026-12-21",
+      "rows": 6890,
+      "checked_through": "2026-12-21"
+    },
+    "000786": {
+      "first_date": "1997-06-06",
+      "last_date": "2026-12-21",
+      "rows": 6956,
+      "checked_through": "2026-12-21"
+    },
+    "000788": {
+      "first_date": "1997-06-16",
+      "last_date": "2026-12-21",
+      "rows": 6920,
+      "checked_through": "2026-12-21"
+    },
+    "000789": {
+      "first_date": "1997-09-23",
+      "last_date": "2026-12-21",
+      "rows": 6989,
+      "checked_through": "2026-12-21"
+    },
+    "000790": {
+      "first_date": "1998-03-27",
+      "last_date": "2026-12-21",
+      "rows": 6812,
+      "checked_through": "2026-12-21"
+    },
+    "000791": {
+      "first_date": "1997-10-14",
+      "last_date": "2026-12-21",
+      "rows": 6941,
+      "checked_through": "2026-12-21"
+    },
+    "000792": {
+      "first_date": "1997-09-04",
+      "last_date": "2026-12-21",
+      "rows": 6498,
+      "checked_through": "2026-12-21"
+    },
+    "000793": {
+      "first_date": "1997-07-29",
+      "last_date": "2026-12-21",
+      "rows": 6625,
+      "checked_through": "2026-12-21"
+    },
+    "000795": {
+      "first_date": "1997-08-08",
+      "last_date": "2026-12-21",
+      "rows": 6902,
+      "checked_through": "2026-12-21"
+    },
+    "000796": {
+      "first_date": "1997-07-03",
+      "last_date": "2026-12-21",
+      "rows": 6549,
+      "checked_through": "2026-12-21"
+    },
+    "000797": {
+      "first_date": "1997-07-15",
+      "last_date": "2026-12-21",
+      "rows": 7034,
+      "checked_through": "2026-12-21"
+    },
+    "000798": {
+      "first_date": "1998-02-12",
+      "last_date": "2026-12-21",
+      "rows": 6835,
+      "checked_through": "2026-12-21"
+    },
+    "000799": {
+      "first_date": "1997-07-18",
+      "last_date": "2026-12-21",
+      "rows": 6897,
+      "checked_through": "2026-12-21"
+    },
+    "000800": {
+      "first_date": "1997-06-18",
+      "last_date": "2026-12-21",
+      "rows": 7075,
+      "checked_through": "2026-12-21"
+    },
+    "000801": {
+      "first_date": "1998-05-06",
+      "last_date": "2026-12-21",
+      "rows": 6801,
+      "checked_through": "2026-12-21"
+    },
+    "000802": {
+      "first_date": "1998-01-08",
+      "last_date": "2026-12-21",
+      "rows": 6763,
+      "checked_through": "2026-12-21"
+    },
+    "000803": {
+      "first_date": "1998-03-03",
+      "last_date": "2026-12-21",
+      "rows": 6601,
+      "checked_through": "2026-12-21"
+    },
+    "000807": {
+      "first_date": "1998-04-08",
+      "last_date": "2026-12-21",
+      "rows": 6776,
+      "checked_through": "2026-12-21"
+    },
+    "000809": {
+      "first_date": "1998-06-16",
+      "last_date": "2026-12-21",
+      "rows": 6614,
+      "checked_through": "2026-12-21"
+    },
+    "000810": {
+      "first_date": "1998-06-02",
+      "last_date": "2026-12-21",
+      "rows": 6459,
+      "checked_through": "2026-12-21"
+    },
+    "000811": {
+      "first_date": "1998-05-28",
+      "last_date": "2026-12-21",
+      "rows": 6780,
+      "checked_through": "2026-12-21"
+    },
+    "000812": {
+      "first_date": "1998-06-23",
+      "last_date": "2026-12-21",
+      "rows": 6523,
+      "checked_through": "2026-12-21"
+    },
+    "000813": {
+      "first_date": "1998-05-19",
+      "last_date": "2026-12-21",
+      "rows": 6432,
+      "checked_through": "2026-12-21"
+    },
+    "000815": {
+      "first_date": "1998-06-09",
+      "last_date": "2026-12-21",
+      "rows": 6472,
+      "checked_through": "2026-12-21"
+    },
+    "000816": {
+      "first_date": "1997-08-18",
+      "last_date": "2026-12-21",
+      "rows": 6951,
+      "checked_through": "2026-12-21"
+    },
+    "000818": {
+      "first_date": "1997-10-17",
+      "last_date": "2026-12-21",
+      "rows": 6528,
+      "checked_through": "2026-12-21"
+    },
+    "000819": {
+      "first_date": "1997-06-25",
+      "last_date": "2026-12-21",
+      "rows": 7047,
+      "checked_through": "2026-12-21"
+    },
+    "000820": {
+      "first_date": "1998-06-30",
+      "last_date": "2026-12-21",
+      "rows": 5880,
+      "checked_through": "2026-12-21"
+    },
+    "000821": {
+      "first_date": "1998-06-26",
+      "last_date": "2026-12-21",
+      "rows": 6658,
+      "checked_through": "2026-12-21"
+    },
+    "000822": {
+      "first_date": "1998-07-03",
+      "last_date": "2026-12-21",
+      "rows": 6833,
+      "checked_through": "2026-12-21"
+    },
+    "000823": {
+      "first_date": "1997-10-08",
+      "last_date": "2026-12-21",
+      "rows": 7027,
+      "checked_through": "2026-12-21"
+    },
+    "000825": {
+      "first_date": "1998-10-21",
+      "last_date": "2026-12-21",
+      "rows": 6653,
+      "checked_through": "2026-12-21"
+    },
+    "000826": {
+      "first_date": "1998-02-25",
+      "last_date": "2026-12-21",
+      "rows": 6657,
+      "checked_through": "2026-12-21"
+    },
+    "000828": {
+      "first_date": "1997-06-17",
+      "last_date": "2026-12-21",
+      "rows": 6855,
+      "checked_through": "2026-12-21"
+    },
+    "000829": {
+      "first_date": "1997-12-02",
+      "last_date": "2026-12-21",
+      "rows": 6591,
+      "checked_through": "2026-12-21"
+    },
+    "000830": {
+      "first_date": "1998-08-07",
+      "last_date": "2026-12-21",
+      "rows": 6800,
+      "checked_through": "2026-12-21"
+    },
+    "000831": {
+      "first_date": "1998-09-11",
+      "last_date": "2026-12-21",
+      "rows": 6306,
+      "checked_through": "2026-12-21"
+    },
+    "000833": {
+      "first_date": "1998-11-11",
+      "last_date": "2026-12-21",
+      "rows": 6538,
+      "checked_through": "2026-12-21"
+    },
+    "000837": {
+      "first_date": "1998-09-28",
+      "last_date": "2026-12-21",
+      "rows": 6712,
+      "checked_through": "2026-12-21"
+    },
+    "000838": {
+      "first_date": "1997-06-26",
+      "last_date": "2026-12-21",
+      "rows": 6852,
+      "checked_through": "2026-12-21"
+    },
+    "000839": {
+      "first_date": "1997-10-31",
+      "last_date": "2026-12-21",
+      "rows": 6867,
+      "checked_through": "2026-12-21"
+    },
+    "000848": {
+      "first_date": "1997-11-13",
+      "last_date": "2026-12-21",
+      "rows": 6964,
+      "checked_through": "2026-12-21"
+    },
+    "000850": {
+      "first_date": "1998-10-07",
+      "last_date": "2026-12-21",
+      "rows": 6630,
+      "checked_through": "2026-12-21"
+    },
+    "000852": {
+      "first_date": "1998-11-26",
+      "last_date": "2026-12-21",
+      "rows": 6592,
+      "checked_through": "2026-12-21"
+    },
+    "000856": {
+      "first_date": "1998-08-13",
+      "last_date": "2026-12-21",
+      "rows": 6751,
+      "checked_through": "2026-12-21"
+    },
+    "000858": {
+      "first_date": "1998-04-27",
+      "last_date": "2026-12-21",
+      "rows": 6812,
+      "checked_through": "2026-12-21"
+    },
+    "000859": {
+      "first_date": "1998-11-19",
+      "last_date": "2026-12-21",
+      "rows": 6709,
+      "checked_through": "2026-12-21"
+    },
+    "000860": {
+      "first_date": "1998-11-04",
+      "last_date": "2026-12-21",
+      "rows": 6720,
+      "checked_through": "2026-12-21"
+    },
+    "000862": {
+      "first_date": "1998-09-15",
+      "last_date": "2026-12-21",
+      "rows": 6385,
+      "checked_through": "2026-12-21"
+    },
+    "000863": {
+      "first_date": "1997-09-25",
+      "last_date": "2026-12-21",
+      "rows": 5618,
+      "checked_through": "2026-12-21"
+    },
+    "000868": {
+      "first_date": "1997-07-25",
+      "last_date": "2026-12-21",
+      "rows": 6945,
+      "checked_through": "2026-12-21"
+    },
+    "000869": {
+      "first_date": "2000-10-26",
+      "last_date": "2026-12-21",
+      "rows": 6284,
+      "checked_through": "2026-12-21"
+    },
+    "000875": {
+      "first_date": "2002-09-26",
+      "last_date": "2026-12-21",
+      "rows": 5668,
+      "checked_through": "2026-12-21"
+    },
+    "000876": {
+      "first_date": "1998-03-11",
+      "last_date": "2026-12-21",
+      "rows": 6734,
+      "checked_through": "2026-12-21"
+    },
+    "000877": {
+      "first_date": "1999-01-07",
+      "last_date": "2026-12-21",
+      "rows": 6655,
+      "checked_through": "2026-12-21"
+    },
+    "000878": {
+      "first_date": "1998-06-02",
+      "last_date": "2026-12-21",
+      "rows": 6706,
+      "checked_through": "2026-12-21"
+    },
+    "000880": {
+      "first_date": "1998-04-02",
+      "last_date": "2026-12-21",
+      "rows": 6672,
+      "checked_through": "2026-12-21"
+    },
+    "000881": {
+      "first_date": "1998-09-02",
+      "last_date": "2026-12-21",
+      "rows": 6632,
+      "checked_through": "2026-12-21"
+    },
+    "000882": {
+      "first_date": "1998-06-16",
+      "last_date": "2026-12-21",
+      "rows": 6709,
+      "checked_through": "2026-12-21"
+    },
+    "000883": {
+      "first_date": "1998-05-19",
+      "last_date": "2026-12-21",
+      "rows": 6651,
+      "checked_through": "2026-12-21"
+    },
+    "000885": {
+      "first_date": "1999-03-19",
+      "last_date": "2026-12-21",
+      "rows": 6225,
+      "checked_through": "2026-12-21"
+    },
+    "000886": {
+      "first_date": "1998-01-23",
+      "last_date": "2026-12-21",
+      "rows": 6922,
+      "checked_through": "2026-12-21"
+    },
+    "000887": {
+      "first_date": "1998-12-03",
+      "last_date": "2026-12-21",
+      "rows": 6429,
+      "checked_through": "2026-12-21"
+    },
+    "000888": {
+      "first_date": "1997-10-21",
+      "last_date": "2026-12-21",
+      "rows": 6983,
+      "checked_through": "2026-12-21"
+    },
+    "000889": {
+      "first_date": "1997-12-18",
+      "last_date": "2026-12-21",
+      "rows": 6537,
+      "checked_through": "2026-12-21"
+    },
+    "000890": {
+      "first_date": "1999-01-19",
+      "last_date": "2026-12-21",
+      "rows": 6529,
+      "checked_through": "2026-12-21"
+    },
+    "000892": {
+      "first_date": "1999-01-15",
+      "last_date": "2026-12-21",
+      "rows": 5974,
+      "checked_through": "2026-12-21"
+    },
+    "000893": {
+      "first_date": "1998-12-24",
+      "last_date": "2026-12-21",
+      "rows": 6339,
+      "checked_through": "2026-12-21"
+    },
+    "000895": {
+      "first_date": "1998-12-10",
+      "last_date": "2026-12-21",
+      "rows": 6224,
+      "checked_through": "2026-12-21"
+    },
+    "000897": {
+      "first_date": "1999-04-22",
+      "last_date": "2026-12-21",
+      "rows": 6586,
+      "checked_through": "2026-12-21"
+    },
+    "000898": {
+      "first_date": "1997-12-25",
+      "last_date": "2026-12-21",
+      "rows": 6952,
+      "checked_through": "2026-12-21"
+    },
+    "000899": {
+      "first_date": "1997-11-26",
+      "last_date": "2026-12-21",
+      "rows": 6909,
+      "checked_through": "2026-12-21"
+    },
+    "000900": {
+      "first_date": "1999-01-28",
+      "last_date": "2026-12-21",
+      "rows": 6506,
+      "checked_through": "2026-12-21"
+    },
+    "000901": {
+      "first_date": "1999-04-01",
+      "last_date": "2026-12-21",
+      "rows": 6489,
+      "checked_through": "2026-12-21"
+    },
+    "000902": {
+      "first_date": "1999-04-08",
+      "last_date": "2026-12-21",
+      "rows": 6487,
+      "checked_through": "2026-12-21"
+    },
+    "000903": {
+      "first_date": "1999-04-15",
+      "last_date": "2026-12-21",
+      "rows": 6498,
+      "checked_through": "2026-12-21"
+    },
+    "000905": {
+      "first_date": "1999-04-29",
+      "last_date": "2026-12-21",
+      "rows": 6416,
+      "checked_through": "2026-12-21"
+    },
+    "000906": {
+      "first_date": "1999-07-07",
+      "last_date": "2026-12-21",
+      "rows": 6425,
+      "checked_through": "2026-12-21"
+    },
+    "000908": {
+      "first_date": "1999-02-03",
+      "last_date": "2026-12-21",
+      "rows": 6309,
+      "checked_through": "2026-12-21"
+    },
+    "000909": {
+      "first_date": "1999-05-07",
+      "last_date": "2026-12-21",
+      "rows": 6625,
+      "checked_through": "2026-12-21"
+    },
+    "000910": {
+      "first_date": "1999-06-30",
+      "last_date": "2026-12-21",
+      "rows": 6573,
+      "checked_through": "2026-12-21"
+    },
+    "000911": {
+      "first_date": "1999-05-27",
+      "last_date": "2026-12-21",
+      "rows": 6543,
+      "checked_through": "2026-12-21"
+    },
+    "000912": {
+      "first_date": "1999-06-03",
+      "last_date": "2026-12-21",
+      "rows": 6186,
+      "checked_through": "2026-12-21"
+    },
+    "000913": {
+      "first_date": "1999-05-14",
+      "last_date": "2026-12-21",
+      "rows": 6581,
+      "checked_through": "2026-12-21"
+    },
+    "000915": {
+      "first_date": "1999-06-09",
+      "last_date": "2026-12-21",
+      "rows": 6624,
+      "checked_through": "2026-12-21"
+    },
+    "000917": {
+      "first_date": "1999-03-25",
+      "last_date": "2026-12-21",
+      "rows": 6330,
+      "checked_through": "2026-12-21"
+    },
+    "000919": {
+      "first_date": "1999-11-18",
+      "last_date": "2026-12-21",
+      "rows": 6521,
+      "checked_through": "2026-12-21"
+    },
+    "000920": {
+      "first_date": "1999-06-16",
+      "last_date": "2026-12-21",
+      "rows": 6251,
+      "checked_through": "2026-12-21"
+    },
+    "000921": {
+      "first_date": "1999-07-13",
+      "last_date": "2026-12-21",
+      "rows": 6244,
+      "checked_through": "2026-12-21"
+    },
+    "000922": {
+      "first_date": "1999-06-18",
+      "last_date": "2026-12-21",
+      "rows": 6433,
+      "checked_through": "2026-12-21"
+    },
+    "000923": {
+      "first_date": "1999-07-14",
+      "last_date": "2026-12-21",
+      "rows": 6441,
+      "checked_through": "2026-12-21"
+    },
+    "000925": {
+      "first_date": "1999-06-11",
+      "last_date": "2026-12-21",
+      "rows": 5908,
+      "checked_through": "2026-12-21"
+    },
+    "000926": {
+      "first_date": "1999-06-18",
+      "last_date": "2026-12-21",
+      "rows": 6555,
+      "checked_through": "2026-12-21"
+    },
+    "000927": {
+      "first_date": "1999-07-27",
+      "last_date": "2026-12-21",
+      "rows": 6497,
+      "checked_through": "2026-12-21"
+    },
+    "000928": {
+      "first_date": "1999-03-12",
+      "last_date": "2026-12-21",
+      "rows": 6547,
+      "checked_through": "2026-12-21"
+    },
+    "000929": {
+      "first_date": "1999-06-23",
+      "last_date": "2026-12-21",
+      "rows": 6416,
+      "checked_through": "2026-12-21"
+    },
+    "000930": {
+      "first_date": "1999-07-12",
+      "last_date": "2026-12-21",
+      "rows": 6433,
+      "checked_through": "2026-12-21"
+    },
+    "000931": {
+      "first_date": "1999-07-12",
+      "last_date": "2026-12-21",
+      "rows": 6342,
+      "checked_through": "2026-12-21"
+    },
+    "000932": {
+      "first_date": "1999-08-03",
+      "last_date": "2026-12-21",
+      "rows": 6360,
+      "checked_through": "2026-12-21"
+    },
+    "000933": {
+      "first_date": "1999-08-31",
+      "last_date": "2026-12-21",
+      "rows": 6524,
+      "checked_through": "2026-12-21"
+    },
+    "000935": {
+      "first_date": "1999-08-24",
+      "last_date": "2026-12-21",
+      "rows": 6191,
+      "checked_through": "2026-12-21"
+    },
+    "000936": {
+      "first_date": "1999-08-10",
+      "last_date": "2026-12-21",
+      "rows": 6533,
+      "checked_through": "2026-12-21"
+    },
+    "000937": {
+      "first_date": "1999-09-09",
+      "last_date": "2026-12-21",
+      "rows": 6522,
+      "checked_through": "2026-12-21"
+    },
+    "000938": {
+      "first_date": "1999-11-04",
+      "last_date": "2026-12-21",
+      "rows": 6331,
+      "checked_through": "2026-12-21"
+    },
+    "000948": {
+      "first_date": "1999-10-14",
+      "last_date": "2026-12-21",
+      "rows": 6424,
+      "checked_through": "2026-12-21"
+    },
+    "000949": {
+      "first_date": "1999-10-21",
+      "last_date": "2026-12-21",
+      "rows": 6485,
+      "checked_through": "2026-12-21"
+    },
+    "000950": {
+      "first_date": "1999-09-16",
+      "last_date": "2026-12-21",
+      "rows": 5925,
+      "checked_through": "2026-12-21"
+    },
+    "000951": {
+      "first_date": "1999-11-25",
+      "last_date": "2026-12-21",
+      "rows": 6334,
+      "checked_through": "2026-12-21"
+    },
+    "000952": {
+      "first_date": "1999-11-12",
+      "last_date": "2026-12-21",
+      "rows": 6375,
+      "checked_through": "2026-12-21"
+    },
+    "000953": {
+      "first_date": "1999-12-02",
+      "last_date": "2026-12-21",
+      "rows": 6186,
+      "checked_through": "2026-12-21"
+    },
+    "000955": {
+      "first_date": "1999-12-09",
+      "last_date": "2026-12-21",
+      "rows": 6326,
+      "checked_through": "2026-12-21"
+    },
+    "000957": {
+      "first_date": "2000-01-13",
+      "last_date": "2026-12-21",
+      "rows": 6425,
+      "checked_through": "2026-12-21"
+    },
+    "000958": {
+      "first_date": "1999-12-23",
+      "last_date": "2026-12-21",
+      "rows": 6350,
+      "checked_through": "2026-12-21"
+    },
+    "000959": {
+      "first_date": "1999-12-16",
+      "last_date": "2026-12-21",
+      "rows": 6094,
+      "checked_through": "2026-12-21"
+    },
+    "000960": {
+      "first_date": "2000-02-21",
+      "last_date": "2026-12-21",
+      "rows": 6349,
+      "checked_through": "2026-12-21"
+    },
+    "000962": {
+      "first_date": "2000-01-20",
+      "last_date": "2026-12-21",
+      "rows": 6218,
+      "checked_through": "2026-12-21"
+    },
+    "000963": {
+      "first_date": "2000-01-27",
+      "last_date": "2026-12-21",
+      "rows": 6355,
+      "checked_through": "2026-12-21"
+    },
+    "000965": {
+      "first_date": "2000-04-06",
+      "last_date": "2026-12-21",
+      "rows": 6282,
+      "checked_through": "2026-12-21"
+    },
+    "000966": {
+      "first_date": "2000-03-16",
+      "last_date": "2026-12-21",
+      "rows": 6414,
+      "checked_through": "2026-12-21"
+    },
+    "000967": {
+      "first_date": "2000-03-30",
+      "last_date": "2026-12-21",
+      "rows": 6152,
+      "checked_through": "2026-12-21"
+    },
+    "000968": {
+      "first_date": "2000-06-22",
+      "last_date": "2026-12-21",
+      "rows": 6146,
+      "checked_through": "2026-12-21"
+    },
+    "000969": {
+      "first_date": "2000-05-29",
+      "last_date": "2026-12-21",
+      "rows": 6301,
+      "checked_through": "2026-12-21"
+    },
+    "000970": {
+      "first_date": "2000-04-20",
+      "last_date": "2026-12-21",
+      "rows": 6386,
+      "checked_through": "2026-12-21"
+    },
+    "000972": {
+      "first_date": "2000-09-26",
+      "last_date": "2026-12-21",
+      "rows": 5922,
+      "checked_through": "2026-12-21"
+    },
+    "000973": {
+      "first_date": "2000-05-25",
+      "last_date": "2026-12-21",
+      "rows": 6247,
+      "checked_through": "2026-12-21"
+    },
+    "000975": {
+      "first_date": "2000-06-08",
+      "last_date": "2026-12-21",
+      "rows": 5919,
+      "checked_through": "2026-12-21"
+    },
+    "000977": {
+      "first_date": "2000-06-08",
+      "last_date": "2026-12-21",
+      "rows": 6313,
+      "checked_through": "2026-12-21"
+    },
+    "000978": {
+      "first_date": "2000-05-18",
+      "last_date": "2026-12-21",
+      "rows": 6326,
+      "checked_through": "2026-12-21"
+    },
+    "000980": {
+      "first_date": "2000-06-16",
+      "last_date": "2026-12-21",
+      "rows": 6173,
+      "checked_through": "2026-12-21"
+    },
+    "000981": {
+      "first_date": "2000-06-22",
+      "last_date": "2026-12-21",
+      "rows": 5290,
+      "checked_through": "2026-12-21"
+    },
+    "000983": {
+      "first_date": "2000-07-26",
+      "last_date": "2026-12-21",
+      "rows": 6344,
+      "checked_through": "2026-12-21"
+    },
+    "000985": {
+      "first_date": "2000-07-26",
+      "last_date": "2026-12-21",
+      "rows": 6356,
+      "checked_through": "2026-12-21"
+    },
+    "000987": {
+      "first_date": "2000-07-18",
+      "last_date": "2026-12-21",
+      "rows": 6192,
+      "checked_through": "2026-12-21"
+    },
+    "000988": {
+      "first_date": "2000-06-08",
+      "last_date": "2026-12-21",
+      "rows": 6359,
+      "checked_through": "2026-12-21"
+    },
+    "000989": {
+      "first_date": "2000-06-28",
+      "last_date": "2026-12-21",
+      "rows": 6264,
+      "checked_through": "2026-12-21"
+    },
+    "000990": {
+      "first_date": "2000-07-06",
+      "last_date": "2026-12-21",
+      "rows": 6096,
+      "checked_through": "2026-12-21"
+    },
+    "000993": {
+      "first_date": "2000-07-31",
+      "last_date": "2026-12-21",
+      "rows": 6316,
+      "checked_through": "2026-12-21"
+    },
+    "000995": {
+      "first_date": "2000-08-07",
+      "last_date": "2026-12-21",
+      "rows": 5501,
+      "checked_through": "2026-12-21"
+    },
+    "000997": {
+      "first_date": "2000-08-07",
+      "last_date": "2026-12-21",
+      "rows": 6199,
+      "checked_through": "2026-12-21"
+    },
+    "000998": {
+      "first_date": "2000-12-11",
+      "last_date": "2026-12-21",
+      "rows": 6084,
+      "checked_through": "2026-12-21"
+    },
+    "000999": {
+      "first_date": "2000-03-09",
+      "last_date": "2026-12-21",
+      "rows": 6224,
+      "checked_through": "2026-12-21"
+    },
+    "001201": {
+      "first_date": "2021-04-28",
+      "last_date": "2026-12-21",
+      "rows": 1370,
+      "checked_through": "2026-12-21"
+    },
+    "001202": {
+      "first_date": "2021-04-29",
+      "last_date": "2026-12-21",
+      "rows": 1369,
+      "checked_through": "2026-12-21"
+    },
+    "001203": {
+      "first_date": "2021-05-10",
+      "last_date": "2026-12-21",
+      "rows": 1365,
+      "checked_through": "2026-12-21"
+    },
+    "001205": {
+      "first_date": "2021-05-13",
+      "last_date": "2026-12-21",
+      "rows": 1362,
+      "checked_through": "2026-12-21"
+    },
+    "001206": {
+      "first_date": "2021-05-18",
+      "last_date": "2026-12-21",
+      "rows": 1350,
+      "checked_through": "2026-12-21"
+    },
+    "001207": {
+      "first_date": "2021-06-23",
+      "last_date": "2026-12-21",
+      "rows": 1334,
+      "checked_through": "2026-12-21"
+    },
+    "001208": {
+      "first_date": "2021-06-24",
+      "last_date": "2026-12-21",
+      "rows": 1333,
+      "checked_through": "2026-12-21"
+    },
+    "001209": {
+      "first_date": "2021-07-23",
+      "last_date": "2026-12-21",
+      "rows": 1312,
+      "checked_through": "2026-12-21"
+    },
+    "001210": {
+      "first_date": "2021-07-29",
+      "last_date": "2026-12-21",
+      "rows": 1308,
+      "checked_through": "2026-12-21"
+    },
+    "001211": {
+      "first_date": "2021-08-05",
+      "last_date": "2026-12-21",
+      "rows": 1303,
+      "checked_through": "2026-12-21"
+    },
+    "001212": {
+      "first_date": "2021-08-23",
+      "last_date": "2026-12-21",
+      "rows": 1289,
+      "checked_through": "2026-12-21"
+    },
+    "001213": {
+      "first_date": "2021-09-08",
+      "last_date": "2026-12-21",
+      "rows": 1279,
+      "checked_through": "2026-12-21"
+    },
+    "001215": {
+      "first_date": "2021-09-06",
+      "last_date": "2026-12-21",
+      "rows": 1281,
+      "checked_through": "2026-12-21"
+    },
+    "001216": {
+      "first_date": "2021-10-19",
+      "last_date": "2026-12-21",
+      "rows": 1257,
+      "checked_through": "2026-12-21"
+    },
+    "001217": {
+      "first_date": "2021-09-29",
+      "last_date": "2026-12-21",
+      "rows": 1266,
+      "checked_through": "2026-12-21"
+    },
+    "001218": {
+      "first_date": "2021-10-15",
+      "last_date": "2026-12-21",
+      "rows": 1259,
+      "checked_through": "2026-12-21"
+    },
+    "001219": {
+      "first_date": "2021-10-21",
+      "last_date": "2026-12-21",
+      "rows": 1255,
+      "checked_through": "2026-12-21"
+    },
+    "001220": {
+      "first_date": "2026-02-03",
+      "last_date": "2026-12-21",
+      "rows": 213,
+      "checked_through": "2026-12-21"
+    },
+    "001221": {
+      "first_date": "2025-07-30",
+      "last_date": "2026-12-21",
+      "rows": 339,
+      "checked_through": "2026-12-21"
+    },
+    "001222": {
+      "first_date": "2022-08-18",
+      "last_date": "2026-12-21",
+      "rows": 1052,
+      "checked_through": "2026-12-21"
+    },
+    "001223": {
+      "first_date": "2022-12-12",
+      "last_date": "2026-12-21",
+      "rows": 976,
+      "checked_through": "2026-12-21"
+    },
+    "001225": {
+      "first_date": "2023-02-22",
+      "last_date": "2026-12-21",
+      "rows": 930,
+      "checked_through": "2026-12-21"
+    },
+    "001226": {
+      "first_date": "2022-06-22",
+      "last_date": "2026-12-21",
+      "rows": 1093,
+      "checked_through": "2026-12-21"
+    },
+    "001227": {
+      "first_date": "2022-01-17",
+      "last_date": "2026-12-21",
+      "rows": 1194,
+      "checked_through": "2026-12-21"
+    },
+    "001228": {
+      "first_date": "2022-04-29",
+      "last_date": "2026-12-21",
+      "rows": 1127,
+      "checked_through": "2026-12-21"
+    },
+    "001229": {
+      "first_date": "2022-08-08",
+      "last_date": "2026-12-21",
+      "rows": 1060,
+      "checked_through": "2026-12-21"
+    },
+    "001230": {
+      "first_date": "2022-07-15",
+      "last_date": "2026-12-21",
+      "rows": 1076,
+      "checked_through": "2026-12-21"
+    },
+    "001231": {
+      "first_date": "2022-08-19",
+      "last_date": "2026-12-21",
+      "rows": 1051,
+      "checked_through": "2026-12-21"
+    },
+    "001232": {
+      "first_date": "2026-08-04",
+      "last_date": "2026-12-21",
+      "rows": 94,
+      "checked_through": "2026-12-21"
+    },
+    "001233": {
+      "first_date": "2025-11-25",
+      "last_date": "2026-12-21",
+      "rows": 261,
+      "checked_through": "2026-12-21"
+    },
+    "001234": {
+      "first_date": "2022-01-11",
+      "last_date": "2026-12-21",
+      "rows": 1198,
+      "checked_through": "2026-12-21"
+    },
+    "001236": {
+      "first_date": "2022-08-05",
+      "last_date": "2026-12-21",
+      "rows": 1061,
+      "checked_through": "2026-12-21"
+    },
+    "001237": {
+      "first_date": "2026-05-22",
+      "last_date": "2026-12-21",
+      "rows": 145,
+      "checked_through": "2026-12-21"
+    },
+    "001238": {
+      "first_date": "2022-09-19",
+      "last_date": "2026-12-21",
+      "rows": 1031,
+      "checked_through": "2026-12-21"
+    },
+    "001239": {
+      "first_date": "2023-12-12",
+      "last_date": "2026-12-21",
+      "rows": 733,
+      "checked_through": "2026-12-21"
+    },
+    "001246": {
+      "first_date": "2026-09-30",
+      "last_date": "2026-12-21",
+      "rows": 54,
+      "checked_through": "2026-12-21"
+    },
+    "001248": {
+      "first_date": "2026-07-02",
+      "last_date": "2026-12-21",
+      "rows": 117,
+      "checked_through": "2026-12-21"
+    },
+    "001255": {
+      "first_date": "2022-09-30",
+      "last_date": "2026-12-21",
+      "rows": 1022,
+      "checked_through": "2026-12-21"
+    },
+    "001256": {
+      "first_date": "2022-12-05",
+      "last_date": "2026-12-21",
+      "rows": 981,
+      "checked_through": "2026-12-21"
+    },
+    "001257": {
+      "first_date": "2026-03-31",
+      "last_date": "2026-12-21",
+      "rows": 179,
+      "checked_through": "2026-12-21"
+    },
+    "001258": {
+      "first_date": "2022-07-27",
+      "last_date": "2026-12-21",
+      "rows": 1068,
+      "checked_through": "2026-12-21"
+    },
+    "001259": {
+      "first_date": "2022-08-31",
+      "last_date": "2026-12-21",
+      "rows": 1043,
+      "checked_through": "2026-12-21"
+    },
+    "001260": {
+      "first_date": "2023-02-16",
+      "last_date": "2026-12-21",
+      "rows": 934,
+      "checked_through": "2026-12-21"
+    },
+    "001266": {
+      "first_date": "2022-02-28",
+      "last_date": "2026-12-21",
+      "rows": 1169,
+      "checked_through": "2026-12-21"
+    },
+    "001267": {
+      "first_date": "2021-11-17",
+      "last_date": "2026-12-21",
+      "rows": 1232,
+      "checked_through": "2026-12-21"
+    },
+    "001268": {
+      "first_date": "2022-06-30",
+      "last_date": "2026-12-21",
+      "rows": 1087,
+      "checked_through": "2026-12-21"
+    },
+    "001269": {
+      "first_date": "2022-09-30",
+      "last_date": "2026-12-21",
+      "rows": 1022,
+      "checked_through": "2026-12-21"
+    },
+    "001270": {
+      "first_date": "2022-06-06",
+      "last_date": "2026-12-21",
+      "rows": 1100,
+      "checked_through": "2026-12-21"
+    },
+    "001277": {
+      "first_date": "2024-09-03",
+      "last_date": "2026-12-21",
+      "rows": 556,
+      "checked_through": "2026-12-21"
+    },
+    "001278": {
+      "first_date": "2023-03-08",
+      "last_date": "2026-12-21",
+      "rows": 920,
+      "checked_through": "2026-12-21"
+    },
+    "001279": {
+      "first_date": "2024-10-11",
+      "last_date": "2026-12-21",
+      "rows": 535,
+      "checked_through": "2026-12-21"
+    },
+    "001280": {
+      "first_date": "2025-12-03",
+      "last_date": "2026-12-21",
+      "rows": 255,
+      "checked_through": "2026-12-21"
+    },
+    "001282": {
+      "first_date": "2023-05-24",
+      "last_date": "2026-12-21",
+      "rows": 869,
+      "checked_through": "2026-12-21"
+    },
+    "001283": {
+      "first_date": "2022-09-05",
+      "last_date": "2026-12-21",
+      "rows": 1040,
+      "checked_through": "2026-12-21"
+    },
+    "001285": {
+      "first_date": "2025-09-30",
+      "last_date": "2026-12-21",
+      "rows": 285,
+      "checked_through": "2026-12-21"
+    },
+    "001286": {
+      "first_date": "2023-04-10",
+      "last_date": "2026-12-21",
+      "rows": 898,
+      "checked_through": "2026-12-21"
+    },
+    "001287": {
+      "first_date": "2023-04-10",
+      "last_date": "2026-12-21",
+      "rows": 898,
+      "checked_through": "2026-12-21"
+    },
+    "001288": {
+      "first_date": "2021-11-01",
+      "last_date": "2026-12-21",
+      "rows": 1248,
+      "checked_through": "2026-12-21"
+    },
+    "001289": {
+      "first_date": "2022-01-24",
+      "last_date": "2026-12-21",
+      "rows": 1189,
+      "checked_through": "2026-12-21"
+    },
+    "001296": {
+      "first_date": "2021-12-24",
+      "last_date": "2026-12-21",
+      "rows": 1209,
+      "checked_through": "2026-12-21"
+    },
+    "001298": {
+      "first_date": "2022-10-31",
+      "last_date": "2026-12-21",
+      "rows": 1006,
+      "checked_through": "2026-12-21"
+    },
+    "001299": {
+      "first_date": "2022-10-31",
+      "last_date": "2026-12-21",
+      "rows": 1006,
+      "checked_through": "2026-12-21"
+    },
+    "001300": {
+      "first_date": "2022-10-19",
+      "last_date": "2026-12-21",
+      "rows": 1014,
+      "checked_through": "2026-12-21"
+    },
+    "001301": {
+      "first_date": "2022-12-28",
+      "last_date": "2026-12-21",
+      "rows": 964,
+      "checked_through": "2026-12-21"
+    },
+    "001306": {
+      "first_date": "2023-11-16",
+      "last_date": "2026-12-21",
+      "rows": 751,
+      "checked_through": "2026-12-21"
+    },
+    "001308": {
+      "first_date": "2022-03-18",
+      "last_date": "2026-12-21",
+      "rows": 1155,
+      "checked_through": "2026-12-21"
+    },
+    "001309": {
+      "first_date": "2022-07-01",
+      "last_date": "2026-12-21",
+      "rows": 1086,
+      "checked_through": "2026-12-21"
+    },
+    "001311": {
+      "first_date": "2023-02-27",
+      "last_date": "2026-12-21",
+      "rows": 927,
+      "checked_through": "2026-12-21"
+    },
+    "001312": {
+      "first_date": "2026-04-21",
+      "last_date": "2026-12-21",
+      "rows": 165,
+      "checked_through": "2026-12-21"
+    },
+    "001313": {
+      "first_date": "2022-02-16",
+      "last_date": "2026-12-21",
+      "rows": 1177,
+      "checked_through": "2026-12-21"
+    },
+    "001314": {
+      "first_date": "2023-02-14",
+      "last_date": "2026-12-21",
+      "rows": 927,
+      "checked_through": "2026-12-21"
+    },
+    "001316": {
+      "first_date": "2022-06-24",
+      "last_date": "2026-12-21",
+      "rows": 1091,
+      "checked_through": "2026-12-21"
+    },
+    "001317": {
+      "first_date": "2021-11-30",
+      "last_date": "2026-12-21",
+      "rows": 1222,
+      "checked_through": "2026-12-21"
+    },
+    "001318": {
+      "first_date": "2022-05-20",
+      "last_date": "2026-12-21",
+      "rows": 1115,
+      "checked_through": "2026-12-21"
+    },
+    "001319": {
+      "first_date": "2022-05-12",
+      "last_date": "2026-12-21",
+      "rows": 1121,
+      "checked_through": "2026-12-21"
+    },
+    "001322": {
+      "first_date": "2022-10-26",
+      "last_date": "2026-12-21",
+      "rows": 1009,
+      "checked_through": "2026-12-21"
+    },
+    "001323": {
+      "first_date": "2022-06-23",
+      "last_date": "2026-12-21",
+      "rows": 1092,
+      "checked_through": "2026-12-21"
+    },
+    "001324": {
+      "first_date": "2023-05-22",
+      "last_date": "2026-12-21",
+      "rows": 871,
+      "checked_through": "2026-12-21"
+    },
+    "001325": {
+      "first_date": "2025-12-18",
+      "last_date": "2026-12-21",
+      "rows": 244,
+      "checked_through": "2026-12-21"
+    },
+    "001326": {
+      "first_date": "2023-11-09",
+      "last_date": "2026-12-21",
+      "rows": 756,
+      "checked_through": "2026-12-21"
+    },
+    "001328": {
+      "first_date": "2023-04-10",
+      "last_date": "2026-12-21",
+      "rows": 898,
+      "checked_through": "2026-12-21"
+    },
+    "001330": {
+      "first_date": "2022-08-18",
+      "last_date": "2026-12-21",
+      "rows": 1052,
+      "checked_through": "2026-12-21"
+    },
+    "001331": {
+      "first_date": "2022-09-08",
+      "last_date": "2026-12-21",
+      "rows": 1008,
+      "checked_through": "2026-12-21"
+    },
+    "001332": {
+      "first_date": "2022-09-20",
+      "last_date": "2026-12-21",
+      "rows": 1030,
+      "checked_through": "2026-12-21"
+    },
+    "001333": {
+      "first_date": "2022-12-08",
+      "last_date": "2026-12-21",
+      "rows": 978,
+      "checked_through": "2026-12-21"
+    },
+    "001335": {
+      "first_date": "2025-04-15",
+      "last_date": "2026-12-21",
+      "rows": 411,
+      "checked_through": "2026-12-21"
+    },
+    "001336": {
+      "first_date": "2022-07-25",
+      "last_date": "2026-12-21",
+      "rows": 1070,
+      "checked_through": "2026-12-21"
+    },
+    "001337": {
+      "first_date": "2023-03-03",
+      "last_date": "2026-12-21",
+      "rows": 923,
+      "checked_through": "2026-12-21"
+    },
+    "001338": {
+      "first_date": "2022-11-16",
+      "last_date": "2026-12-21",
+      "rows": 994,
+      "checked_through": "2026-12-21"
+    },
+    "001339": {
+      "first_date": "2022-08-15",
+      "last_date": "2026-12-21",
+      "rows": 1055,
+      "checked_through": "2026-12-21"
+    },
+    "001356": {
+      "first_date": "2025-01-23",
+      "last_date": "2026-12-21",
+      "rows": 462,
+      "checked_through": "2026-12-21"
+    },
+    "001358": {
+      "first_date": "2023-12-21",
+      "last_date": "2026-12-21",
+      "rows": 726,
+      "checked_through": "2026-12-21"
+    },
+    "001359": {
+      "first_date": "2024-03-28",
+      "last_date": "2026-12-21",
+      "rows": 663,
+      "checked_through": "2026-12-21"
+    },
+    "001360": {
+      "first_date": "2023-04-10",
+      "last_date": "2026-12-21",
+      "rows": 898,
+      "checked_through": "2026-12-21"
+    },
+    "001365": {
+      "first_date": "2026-05-18",
+      "last_date": "2026-12-21",
+      "rows": 149,
+      "checked_through": "2026-12-21"
+    },
+    "001366": {
+      "first_date": "2023-03-07",
+      "last_date": "2026-12-21",
+      "rows": 921,
+      "checked_through": "2026-12-21"
+    },
+    "001367": {
+      "first_date": "2023-04-10",
+      "last_date": "2026-12-21",
+      "rows": 898,
+      "checked_through": "2026-12-21"
+    },
+    "001368": {
+      "first_date": "2023-03-13",
+      "last_date": "2026-12-21",
+      "rows": 917,
+      "checked_through": "2026-12-21"
+    },
+    "001369": {
+      "first_date": "2025-12-30",
+      "last_date": "2026-12-21",
+      "rows": 236,
+      "checked_through": "2026-12-21"
+    },
+    "001373": {
+      "first_date": "2023-06-01",
+      "last_date": "2026-12-21",
+      "rows": 863,
+      "checked_through": "2026-12-21"
+    },
+    "001376": {
+      "first_date": "2023-11-03",
+      "last_date": "2026-12-21",
+      "rows": 760,
+      "checked_through": "2026-12-21"
+    },
+    "001378": {
+      "first_date": "2023-10-30",
+      "last_date": "2026-12-21",
+      "rows": 764,
+      "checked_through": "2026-12-21"
+    },
+    "001379": {
+      "first_date": "2024-01-19",
+      "last_date": "2026-12-21",
+      "rows": 706,
+      "checked_through": "2026-12-21"
+    },
+    "001380": {
+      "first_date": "2023-05-16",
+      "last_date": "2026-12-21",
+      "rows": 875,
+      "checked_through": "2026-12-21"
+    },
+    "001381": {
+      "first_date": "2026-11-03",
+      "last_date": "2026-12-21",
+      "rows": 35,
+      "checked_through": "2026-12-21"
+    },
+    "001382": {
+      "first_date": "2025-03-21",
+      "last_date": "2026-12-21",
+      "rows": 427,
+      "checked_through": "2026-12-21"
+    },
+    "001386": {
+      "first_date": "2025-10-22",
+      "last_date": "2026-12-21",
+      "rows": 285,
+      "checked_through": "2026-12-21"
+    },
+    "001387": {
+      "first_date": "2024-01-11",
+      "last_date": "2026-12-21",
+      "rows": 712,
+      "checked_through": "2026-12-21"
+    },
+    "001388": {
+      "first_date": "2025-07-01",
+      "last_date": "2026-12-21",
+      "rows": 360,
+      "checked_through": "2026-12-21"
+    },
+    "001389": {
+      "first_date": "2024-04-02",
+      "last_date": "2026-12-21",
+      "rows": 660,
+      "checked_through": "2026-12-21"
+    },
+    "001390": {
+      "first_date": "2025-05-29",
+      "last_date": "2026-12-21",
+      "rows": 382,
+      "checked_through": "2026-12-21"
+    },
+    "001391": {
+      "first_date": "2024-12-30",
+      "last_date": "2026-12-21",
+      "rows": 479,
+      "checked_through": "2026-12-21"
+    },
+    "001393": {
+      "first_date": "2026-05-15",
+      "last_date": "2026-12-21",
+      "rows": 150,
+      "checked_through": "2026-12-21"
+    },
+    "001395": {
+      "first_date": "2025-01-27",
+      "last_date": "2026-12-21",
+      "rows": 460,
+      "checked_through": "2026-12-21"
+    },
+    "001396": {
+      "first_date": "2025-12-30",
+      "last_date": "2026-12-21",
+      "rows": 236,
+      "checked_through": "2026-12-21"
+    },
+    "001399": {
+      "first_date": "2026-06-26",
+      "last_date": "2026-12-21",
+      "rows": 121,
+      "checked_through": "2026-12-21"
+    },
+    "001400": {
+      "first_date": "2025-04-24",
+      "last_date": "2026-12-21",
+      "rows": 404,
+      "checked_through": "2026-12-21"
+    },
+    "001696": {
+      "first_date": "1997-03-06",
+      "last_date": "2026-12-21",
+      "rows": 6895,
+      "checked_through": "2026-12-21"
+    },
+    "001872": {
+      "first_date": "1993-05-05",
+      "last_date": "2026-12-21",
+      "rows": 7808,
+      "checked_through": "2026-12-21"
+    },
+    "001896": {
+      "first_date": "1998-01-22",
+      "last_date": "2026-12-21",
+      "rows": 6753,
+      "checked_through": "2026-12-21"
+    },
+    "001914": {
+      "first_date": "1994-09-28",
+      "last_date": "2026-12-21",
+      "rows": 7603,
+      "checked_through": "2026-12-21"
+    },
+    "001965": {
+      "first_date": "2017-12-25",
+      "last_date": "2026-12-21",
+      "rows": 2181,
+      "checked_through": "2026-12-21"
+    },
+    "001979": {
+      "first_date": "2015-12-30",
+      "last_date": "2026-12-21",
+      "rows": 2650,
+      "checked_through": "2026-12-21"
+    },
+    "002001": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5408,
+      "checked_through": "2026-12-21"
+    },
+    "002003": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5303,
+      "checked_through": "2026-12-21"
+    },
+    "002004": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5237,
+      "checked_through": "2026-12-21"
+    },
+    "002005": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5128,
+      "checked_through": "2026-12-21"
+    },
+    "002006": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5052,
+      "checked_through": "2026-12-21"
+    },
+    "002007": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5392,
+      "checked_through": "2026-12-21"
+    },
+    "002008": {
+      "first_date": "2004-06-25",
+      "last_date": "2026-12-21",
+      "rows": 5380,
+      "checked_through": "2026-12-21"
+    },
+    "002009": {
+      "first_date": "2004-06-29",
+      "last_date": "2026-12-21",
+      "rows": 5270,
+      "checked_through": "2026-12-21"
+    },
+    "002010": {
+      "first_date": "2004-06-29",
+      "last_date": "2026-12-21",
+      "rows": 5286,
+      "checked_through": "2026-12-21"
+    },
+    "002011": {
+      "first_date": "2004-07-05",
+      "last_date": "2026-12-21",
+      "rows": 5214,
+      "checked_through": "2026-12-21"
+    },
+    "002012": {
+      "first_date": "2004-07-05",
+      "last_date": "2026-12-21",
+      "rows": 5070,
+      "checked_through": "2026-12-21"
+    },
+    "002014": {
+      "first_date": "2004-07-08",
+      "last_date": "2026-12-21",
+      "rows": 5288,
+      "checked_through": "2026-12-21"
+    },
+    "002015": {
+      "first_date": "2004-07-08",
+      "last_date": "2026-12-21",
+      "rows": 4862,
+      "checked_through": "2026-12-21"
+    },
+    "002016": {
+      "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+    },
+    "002017": {
+      "first_date": "2004-07-13",
+      "last_date": "2026-12-21",
+      "rows": 5372,
+      "checked_through": "2026-12-21"
+    },
+    "002019": {
+      "first_date": "2004-07-13",
+      "last_date": "2026-12-21",
+      "rows": 5293,
+      "checked_through": "2026-12-21"
+    },
+    "002020": {
+      "first_date": "2004-07-15",
+      "last_date": "2026-12-21",
+      "rows": 5296,
+      "checked_through": "2026-12-21"
+    },
+    "002021": {
+      "first_date": "2004-07-15",
+      "last_date": "2026-12-21",
+      "rows": 5020,
+      "checked_through": "2026-12-21"
+    },
+    "002022": {
+      "first_date": "2004-07-21",
+      "last_date": "2026-12-21",
+      "rows": 5366,
+      "checked_through": "2026-12-21"
+    },
+    "002023": {
+      "first_date": "2004-07-21",
+      "last_date": "2026-12-21",
+      "rows": 5389,
+      "checked_through": "2026-12-21"
+    },
+    "002024": {
+      "first_date": "2004-07-21",
+      "last_date": "2026-12-21",
+      "rows": 5364,
+      "checked_through": "2026-12-21"
+    },
+    "002025": {
+      "first_date": "2004-07-26",
+      "last_date": "2026-12-21",
+      "rows": 5204,
+      "checked_through": "2026-12-21"
+    },
+    "002026": {
+      "first_date": "2004-07-27",
+      "last_date": "2026-12-21",
+      "rows": 5286,
+      "checked_through": "2026-12-21"
+    },
+    "002027": {
+      "first_date": "2004-08-04",
+      "last_date": "2026-12-21",
+      "rows": 5291,
+      "checked_through": "2026-12-21"
+    },
+    "002028": {
+      "first_date": "2004-08-05",
+      "last_date": "2026-12-21",
+      "rows": 5393,
+      "checked_through": "2026-12-21"
+    },
+    "002029": {
+      "first_date": "2004-08-06",
+      "last_date": "2026-12-21",
+      "rows": 5372,
+      "checked_through": "2026-12-21"
+    },
+    "002030": {
+      "first_date": "2004-08-09",
+      "last_date": "2026-12-21",
+      "rows": 5327,
+      "checked_through": "2026-12-21"
+    },
+    "002031": {
+      "first_date": "2004-08-16",
+      "last_date": "2026-12-21",
+      "rows": 5331,
+      "checked_through": "2026-12-21"
+    },
+    "002032": {
+      "first_date": "2004-08-17",
+      "last_date": "2026-12-21",
+      "rows": 5325,
+      "checked_through": "2026-12-21"
+    },
+    "002033": {
+      "first_date": "2004-08-25",
+      "last_date": "2026-12-21",
+      "rows": 5269,
+      "checked_through": "2026-12-21"
+    },
+    "002034": {
+      "first_date": "2004-08-26",
+      "last_date": "2026-12-21",
+      "rows": 5228,
+      "checked_through": "2026-12-21"
+    },
+    "002035": {
+      "first_date": "2004-09-01",
+      "last_date": "2026-12-21",
+      "rows": 5319,
+      "checked_through": "2026-12-21"
+    },
+    "002036": {
+      "first_date": "2004-09-03",
+      "last_date": "2026-12-21",
+      "rows": 5245,
+      "checked_through": "2026-12-21"
+    },
+    "002037": {
+      "first_date": "2004-09-08",
+      "last_date": "2026-12-21",
+      "rows": 5161,
+      "checked_through": "2026-12-21"
+    },
+    "002038": {
+      "first_date": "2004-09-09",
+      "last_date": "2026-12-21",
+      "rows": 5364,
+      "checked_through": "2026-12-21"
+    },
+    "002039": {
+      "first_date": "2005-03-03",
+      "last_date": "2026-12-21",
+      "rows": 5220,
+      "checked_through": "2026-12-21"
+    },
+    "002040": {
+      "first_date": "2005-03-25",
+      "last_date": "2026-12-21",
+      "rows": 5095,
+      "checked_through": "2026-12-21"
+    },
+    "002041": {
+      "first_date": "2005-04-18",
+      "last_date": "2026-12-21",
+      "rows": 5216,
+      "checked_through": "2026-12-21"
+    },
+    "002042": {
+      "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&secid=0.002042&beg"
+    },
+    "002043": {
+      "first_date": "2005-05-10",
+      "last_date": "2026-12-21",
+      "rows": 5088,
+      "checked_through": "2026-12-21"
+    },
+    "002044": {
+      "first_date": "2005-05-18",
+      "last_date": "2026-12-21",
+      "rows": 4886,
+      "checked_through": "2026-12-21"
+    },
+    "002045": {
+      "first_date": "2005-05-23",
+      "last_date": "2026-12-21",
+      "rows": 5137,
+      "checked_through": "2026-12-21"
+    },
+    "002046": {
+      "first_date": "2005-05-26",
+      "last_date": "2026-12-21",
+      "rows": 5092,
+      "checked_through": "2026-12-21"
+    },
+    "002047": {
+      "first_date": "2005-05-31",
+      "last_date": "2026-12-21",
+      "rows": 4933,
+      "checked_through": "2026-12-21"
+    },
+    "002048": {
+      "first_date": "2005-06-03",
+      "last_date": "2026-12-21",
+      "rows": 5056,
+      "checked_through": "2026-12-21"
+    },
+    "002049": {
+      "first_date": "2005-06-06",
+      "last_date": "2026-12-21",
+      "rows": 4896,
+      "checked_through": "2026-12-21"
+    },
+    "002050": {
+      "first_date": "2005-06-07",
+      "last_date": "2026-12-21",
+      "rows": 5009,
+      "checked_through": "2026-12-21"
+    },
+    "002051": {
+      "first_date": "2006-06-19",
+      "last_date": "2026-12-21",
+      "rows": 4752,
+      "checked_through": "2026-12-21"
+    },
+    "002052": {
+      "first_date": "2006-06-27",
+      "last_date": "2026-12-21",
+      "rows": 4657,
+      "checked_through": "2026-12-21"
+    },
+    "002053": {
+      "first_date": "2006-06-27",
+      "last_date": "2026-12-21",
+      "rows": 4539,
+      "checked_through": "2026-12-21"
+    },
+    "002054": {
+      "first_date": "2006-07-25",
+      "last_date": "2026-12-21",
+      "rows": 4922,
+      "checked_through": "2026-12-21"
+    },
+    "002055": {
+      "first_date": "2006-07-25",
+      "last_date": "2026-12-21",
+      "rows": 4844,
+      "checked_through": "2026-12-21"
+    },
+    "002056": {
+      "first_date": "2006-08-02",
+      "last_date": "2026-12-21",
+      "rows": 4930,
+      "checked_through": "2026-12-21"
+    },
+    "002057": {
+      "first_date": "2006-08-02",
+      "last_date": "2026-12-21",
+      "rows": 4694,
+      "checked_through": "2026-12-21"
+    },
+    "002058": {
+      "first_date": "2006-08-02",
+      "last_date": "2026-12-21",
+      "rows": 4900,
+      "checked_through": "2026-12-21"
+    },
+    "002059": {
+      "first_date": "2006-08-10",
+      "last_date": "2026-12-21",
+      "rows": 4588,
+      "checked_through": "2026-12-21"
+    },
+    "002060": {
+      "first_date": "2006-08-10",
+      "last_date": "2026-12-21",
+      "rows": 4882,
+      "checked_through": "2026-12-21"
+    },
+    "002061": {
+      "first_date": "2006-08-16",
+      "last_date": "2026-12-21",
+      "rows": 4686,
+      "checked_through": "2026-12-21"
+    },
+    "002062": {
+      "first_date": "2006-08-16",
+      "last_date": "2026-12-21",
+      "rows": 4883,
+      "checked_through": "2026-12-21"
+    },
+    "002063": {
+      "first_date": "2006-08-23",
+      "last_date": "2026-12-21",
+      "rows": 4832,
+      "checked_through": "2026-12-21"
+    },
+    "002064": {
+      "first_date": "2006-08-23",
+      "last_date": "2026-12-21",
+      "rows": 4914,
+      "checked_through": "2026-12-21"
+    },
+    "002065": {
+      "first_date": "2006-08-23",
+      "last_date": "2026-12-21",
+      "rows": 4568,
+      "checked_through": "2026-12-21"
+    },
+    "002066": {
+      "first_date": "2006-08-23",
+      "last_date": "2026-12-21",
+      "rows": 4912,
+      "checked_through": "2026-12-21"
+    },
+    "002067": {
+      "first_date": "2006-09-15",
+      "last_date": "2026-12-21",
+      "rows": 4887,
+      "checked_through": "2026-12-21"
+    },
+    "002068": {
+      "first_date": "2006-09-15",
+      "last_date": "2026-12-21",
+      "rows": 4881,
+      "checked_through": "2026-12-21"
+    },
+    "002069": {
+      "first_date": "2006-09-28",
+      "last_date": "2026-12-21",
+      "rows": 4722,
+      "checked_through": "2026-12-21"
+    },
+    "002072": {
+      "first_date": "2006-10-18",
+      "last_date": "2026-12-21",
+      "rows": 4353,
+      "checked_through": "2026-12-21"
+    },
+    "002073": {
+      "first_date": "2006-10-18",
+      "last_date": "2026-12-21",
+      "rows": 4842,
+      "checked_through": "2026-12-21"
+    },
+    "002074": {
+      "first_date": "2006-10-18",
+      "last_date": "2026-12-21",
+      "rows": 4672,
+      "checked_through": "2026-12-21"
+    },
+    "002075": {
+      "first_date": "2006-10-25",
+      "last_date": "2026-12-21",
+      "rows": 3944,
+      "checked_through": "2026-12-21"
+    },
+    "002076": {
+      "first_date": "2006-10-25",
+      "last_date": "2026-12-21",
+      "rows": 4560,
+      "checked_through": "2026-12-21"
+    },
+    "002077": {
+      "first_date": "2006-11-16",
+      "last_date": "2026-12-21",
+      "rows": 4756,
+      "checked_through": "2026-12-21"
+    },
+    "002078": {
+      "first_date": "2006-11-16",
+      "last_date": "2026-12-21",
+      "rows": 4825,
+      "checked_through": "2026-12-21"
+    },
+    "002079": {
+      "first_date": "2006-11-16",
+      "last_date": "2026-12-21",
+      "rows": 4809,
+      "checked_through": "2026-12-21"
+    },
+    "002080": {
+      "first_date": "2006-11-20",
+      "last_date": "2026-12-21",
+      "rows": 4723,
+      "checked_through": "2026-12-21"
+    },
+    "002081": {
+      "first_date": "2006-11-20",
+      "last_date": "2026-12-21",
+      "rows": 4808,
+      "checked_through": "2026-12-21"
+    },
+    "002082": {
+      "first_date": "2006-11-20",
+      "last_date": "2026-12-21",
+      "rows": 4488,
+      "checked_through": "2026-12-21"
+    },
+    "002083": {
+      "first_date": "2006-11-24",
+      "last_date": "2026-12-21",
+      "rows": 4857,
+      "checked_through": "2026-12-21"
+    },
+    "002084": {
+      "first_date": "2006-11-24",
+      "last_date": "2026-12-21",
+      "rows": 4801,
+      "checked_through": "2026-12-21"
+    },
+    "002085": {
+      "first_date": "2006-11-28",
+      "last_date": "2026-12-21",
+      "rows": 4707,
+      "checked_through": "2026-12-21"
+    },
+    "002086": {
+      "first_date": "2006-11-28",
+      "last_date": "2026-12-21",
+      "rows": 4742,
+      "checked_through": "2026-12-21"
+    },
+    "002088": {
+      "first_date": "2006-11-30",
+      "last_date": "2026-12-21",
+      "rows": 4787,
+      "checked_through": "2026-12-21"
+    },
+    "002090": {
+      "first_date": "2006-12-08",
+      "last_date": "2026-12-21",
+      "rows": 4716,
+      "checked_through": "2026-12-21"
+    },
+    "002091": {
+      "first_date": "2006-12-08",
+      "last_date": "2026-12-21",
+      "rows": 4713,
+      "checked_through": "2026-12-21"
+    },
+    "002092": {
+      "first_date": "2006-12-08",
+      "last_date": "2026-12-21",
+      "rows": 4667,
+      "checked_through": "2026-12-21"
+    },
+    "002093": {
+      "first_date": "2006-12-15",
+      "last_date": "2026-12-21",
+      "rows": 4808,
+      "checked_through": "2026-12-21"
+    },
+    "002094": {
+      "first_date": "2006-12-15",
+      "last_date": "2026-12-21",
+      "rows": 4633,
+      "checked_through": "2026-12-21"
+    },
+    "002095": {
+      "first_date": "2006-12-15",
+      "last_date": "2026-12-21",
+      "rows": 4853,
+      "checked_through": "2026-12-21"
+    },
+    "002096": {
+      "first_date": "2006-12-22",
+      "last_date": "2026-12-21",
+      "rows": 4766,
+      "checked_through": "2026-12-21"
+    },
+    "002097": {
+      "first_date": "2006-12-22",
+      "last_date": "2026-12-21",
+      "rows": 4733,
+      "checked_through": "2026-12-21"
+    },
+    "002098": {
+      "first_date": "2006-12-22",
+      "last_date": "2026-12-21",
+      "rows": 4511,
+      "checked_through": "2026-12-21"
+    },
+    "002099": {
+      "first_date": "2006-12-26",
+      "last_date": "2026-12-21",
+      "rows": 4644,
+      "checked_through": "2026-12-21"
+    },
+    "002100": {
+      "first_date": "2006-12-26",
+      "last_date": "2026-12-21",
+      "rows": 4652,
+      "checked_through": "2026-12-21"
+    },
+    "002101": {
+      "first_date": "2006-12-29",
+      "last_date": "2026-12-21",
+      "rows": 4720,
+      "checked_through": "2026-12-21"
+    },
+    "002102": {
+      "first_date": "2006-12-29",
+      "last_date": "2026-12-21",
+      "rows": 4460,
+      "checked_through": "2026-12-21"
+    },
+    "002103": {
+      "first_date": "2007-01-10",
+      "last_date": "2026-12-21",
+      "rows": 4516,
+      "checked_through": "2026-12-21"
+    },
+    "002104": {
+      "first_date": "2007-01-10",
+      "last_date": "2026-12-21",
+      "rows": 4776,
+      "checked_through": "2026-12-21"
+    },
+    "002105": {
+      "first_date": "2007-01-12",
+      "last_date": "2026-12-21",
+      "rows": 4815,
+      "checked_through": "2026-12-21"
+    },
+    "002106": {
+      "first_date": "2007-01-12",
+      "last_date": "2026-12-21",
+      "rows": 4683,
+      "checked_through": "2026-12-21"
+    },
+    "002107": {
+      "first_date": "2007-01-24",
+      "last_date": "2026-12-21",
+      "rows": 4799,
+      "checked_through": "2026-12-21"
+    },
+    "002108": {
+      "first_date": "2007-01-24",
+      "last_date": "2026-12-21",
+      "rows": 4774,
+      "checked_through": "2026-12-21"
+    },
+    "002109": {
+      "first_date": "2007-01-26",
+      "last_date": "2026-12-21",
+      "rows": 4637,
+      "checked_through": "2026-12-21"
+    },
+    "002110": {
+      "first_date": "2007-01-26",
+      "last_date": "2026-12-21",
+      "rows": 4537,
+      "checked_through": "2026-12-21"
+    },
+    "002111": {
+      "first_date": "2007-01-26",
+      "last_date": "2026-12-21",
+      "rows": 4716,
+      "checked_through": "2026-12-21"
+    },
+    "002112": {
+      "first_date": "2007-02-08",
+      "last_date": "2026-12-21",
+      "rows": 4474,
+      "checked_through": "2026-12-21"
+    },
+    "002114": {
+      "first_date": "2007-02-15",
+      "last_date": "2026-12-21",
+      "rows": 4613,
+      "checked_through": "2026-12-21"
+    },
+    "002115": {
+      "first_date": "2007-02-15",
+      "last_date": "2026-12-21",
+      "rows": 4622,
+      "checked_through": "2026-12-21"
+    },
+    "002116": {
+      "first_date": "2007-02-15",
+      "last_date": "2026-12-21",
+      "rows": 4739,
+      "checked_through": "2026-12-21"
+    },
+    "002117": {
+      "first_date": "2007-03-02",
+      "last_date": "2026-12-21",
+      "rows": 4783,
+      "checked_through": "2026-12-21"
+    },
+    "002119": {
+      "first_date": "2007-03-02",
+      "last_date": "2026-12-21",
+      "rows": 4681,
+      "checked_through": "2026-12-21"
     }
   },
   "target_date": "2026-12-21",
-  "updated_at": "2026-12-22T03:23:58.386897+08:00",
+  "updated_at": "2026-12-22T11:21:25.698461+08:00",
   "universe_count": 5583,
   "source": "Eastmoney via AKShare",
   "adjustment": "none",
   "requested_start": "1990-01-01",
   "coverage": "Currently listed Shanghai/Shenzhen/Beijing A shares available from provider; delisted history not guaranteed",
-  "downloaded_symbols": 244,
-  "current_symbols": 2,
+  "downloaded_symbols": 642,
+  "current_symbols": 400,
   "complete_for_target": false
 }
