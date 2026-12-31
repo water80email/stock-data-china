@@ -4195,7 +4195,10 @@
       "checked_through": "2026-12-29"
     },
     "002177": {
-      "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&secid=0.002177&beg"
+      "first_date": "2007-11-01",
+      "last_date": "2026-12-31",
+      "rows": 4606,
+      "checked_through": "2026-12-31"
     },
     "002178": {
       "first_date": "2007-11-01",
@@ -4216,10 +4219,13 @@
       "checked_through": "2026-12-30"
     },
     "002181": {
-      "error": "东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
+      "first_date": "2007-11-16",
+      "last_date": "2026-12-31",
+      "rows": 4532,
+      "checked_through": "2026-12-31"
     },
     "002182": {
-      "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&secid=0.002182&beg"
+      "error": "东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。"
     },
     "002183": {
       "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&secid=0.002183&beg"
@@ -4303,14 +4309,14 @@
       "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=0&secid=0.002209&beg"
     }
   },
-  "target_date": "2026-12-30",
-  "updated_at": "2026-12-31T17:48:18.525122+08:00",
+  "target_date": "2026-12-31",
+  "updated_at": "2027-01-01T05:01:02.318831+08:00",
   "universe_count": 5583,
   "source": "Eastmoney via AKShare",
   "adjustment": "none",
   "requested_start": "1990-01-01",
   "coverage": "Currently listed Shanghai/Shenzhen/Beijing A shares available from provider; delisted history not guaranteed",
-  "downloaded_symbols": 702,
-  "current_symbols": 3,
+  "downloaded_symbols": 704,
+  "current_symbols": 2,
   "complete_for_target": false
 }
